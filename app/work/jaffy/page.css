@@ -1,0 +1,143 @@
+/* ===== Jaffy: one shot, layer by layer =====
+   Class names match components/LayerStepper.tsx. The spacing between shots and
+   the wipe come from the Sola page's styles, which this page also loads. */
+
+.layers{ margin: 0; }
+
+.layers__cap{
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.layers__title{
+  font-family: var(--v-display);
+  font-weight: 700;
+  font-size: 30px;
+  font-size: clamp(18px, 2.2vw, 30px);
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.layers__craft{
+  font-family: var(--v-mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--v-grey);
+  text-align: right;
+}
+
+.layers__frame{
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #12141A;
+}
+
+.layers__frame video{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  visibility: hidden;
+}
+.layers__frame video.is-shown{ visibility: visible; }
+
+.layers__play{
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  background: var(--v-black);
+  color: #fff;
+  font-family: var(--v-mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.layers__steps{
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.layers__steps button{
+  min-height: 48px;
+  padding: 10px 0 0;
+  border: 0;
+  border-top: 3px solid var(--v-rule);
+  background: none;
+  color: var(--v-grey);
+  font-family: var(--v-mono);
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  text-align: left;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color var(--v-fast), border-color var(--v-fast);
+}
+.layers__steps button[aria-pressed="true"]{ color: var(--v-lime); border-color: var(--v-lime); }
+@media (hover: hover){
+  .layers__steps button:not([aria-pressed="true"]):hover{ color: #fff; border-color: #fff; }
+}
+
+.layers__note{
+  margin: 10px 0 0;
+  max-width: 70ch;
+  min-height: 3em;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--v-grey-2);
+}
+
+.jaffy-gap{ margin-top: 40px; margin-top: clamp(24px, 3vw, 40px); }
+
+.jaffy-sheets{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.jaffy-sheets img{ width: 100%; height: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+
+.jaffy-art, .jaffy-looks{ display: grid; gap: 24px; }
+.jaffy-art{ grid-template-columns: repeat(2, minmax(0, 420px)); justify-content: start; }
+.jaffy-looks{ grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.jaffy-art figure, .jaffy-looks figure{ margin: 0; }
+.jaffy-art img, .jaffy-looks img{ display: block; width: 100%; }
+.jaffy-art figcaption, .jaffy-looks figcaption{ margin-top: 10px; font-family: var(--v-mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--v-grey); }
+
+.jaffy-films{ display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 24px; }
+.jaffy-films--two{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.jaffy-films figure{ margin: 0; }
+.jaffy-films video{ display: block; width: 100%; aspect-ratio: 16 / 9; background: #12141A; }
+.jaffy-films figcaption{ display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 12px; }
+.jaffy-films .layers__title{ font-size: 20px; }
+
+@media (max-width: 900px){
+  .jaffy-films, .jaffy-films--two{ grid-template-columns: 1fr; }
+}
+@media (max-width: 600px){
+  .layers__cap{ flex-direction: column; gap: 6px; }
+  .layers__craft{ text-align: left; }
+  .layers__steps{ grid-auto-flow: row; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .jaffy-art{ gap: 12px; }
+  .jaffy-looks{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .layers__steps button{ font-size: 12px; letter-spacing: 0; }
+  .layers__play{ top: 10px; right: 10px; }
+  .jaffy-sheets{ grid-template-columns: 1fr; }
+}
+
+@supports not (aspect-ratio: 1 / 1){
+  .layers__frame::before{ content: ""; display: block; padding-top: 56.25%; }
+}
+
+/* captions on the white section */
+.v-sec--white .v-case-frames figcaption, .v-sec--white .v-case-frames figcaption span{ color: #4A4F5C; }
