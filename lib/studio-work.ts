@@ -1,4 +1,5 @@
 import { solaProject } from "./sola";
+import { jaffyProject } from "./jaffy";
 
 // One line of the "what was shot, what was AI" block on a case study.
 export type BreakdownLine = { label: string; text: string };
@@ -244,6 +245,7 @@ export const dreamProject: StudioProject = {
 
 export const studioProjects = [
   solaProject,
+  jaffyProject,
   tbcbProject,
   tsvcProject,
   tdbgProject,
@@ -255,6 +257,7 @@ export const studioProjects = [
 // and one fact about how it was made. Shown on the homepage and the Work page.
 export const workFacts: Record<string, { who: string; length: string; fact: string }> = {
   sola: { who: "Sola, with Shift", length: "Multi-spot campaign", fact: "AI and VFX on photographed plates" },
+  jaffy: { who: "Jaffa Plus", length: "3 x 28 seconds", fact: "AI character, real plates" },
   tbcb: { who: "Siebert Financial, with TOML", length: "30 seconds", fact: "Fully generated picture" },
   tsvc: { who: "Siebert Financial, with TOML", length: "30 seconds", fact: "Fully generated picture" },
   tdbg: { who: "Siebert, with TOML", length: "30 seconds", fact: "Fully generated picture" },
