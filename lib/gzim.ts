@@ -50,7 +50,7 @@ export const gzimProject: StudioProject = {
 export const gzimMakingOf = {
   src: `${V}/making-of.mp4`,
   poster: `${I}/making-of-poster.jpg`,
-  runtime: "2:09",
+  runtime: "2:24",
 };
 
 export const gzimLead = [
@@ -121,6 +121,18 @@ export const gzimWall: Shot = {
     layer("wall-04", "4", "Four takes. Same man, same sofa, same mandarin."),
     layer("wall-16", "16", "Sixteen. The sofa changes, the light changes, he does not care."),
     layer("wall-64", "64", "Sixty-four different shots of the same bite, and this is not all of them."),
+  ],
+};
+
+export const gzimEdit: Shot = {
+  id: "edit",
+  title: "The real timelines",
+  craft: "Edit / from first cut to final",
+  layers: [
+    layer("edit-first", "First cut", "55 picture clips, and 40 of them are still pictures."),
+    layer("edit-long", "The long one", "32 picture clips laid out over 3 minutes and 51 seconds."),
+    layer("edit-best", "Three takes", "37 shots with three takes each. The best one is on top."),
+    layer("edit-final", "Final edit", "169 picture clips and 195 sound clips, for 79 seconds of film."),
   ],
 };
 
