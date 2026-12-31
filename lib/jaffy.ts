@@ -36,7 +36,7 @@ export const jaffyDrawing: Shot = {
 };
 
 export const jaffyOrigin = [
-  { src: `${I}/origin-design.jpg`, alt: "Purple Jaffy from three sides, thumb up, in the client's first design", caption: "The client’s first design" },
+  { src: `${I}/origin-design.jpg`, alt: "Purple Jaffy from three sides, thumb up, in an early test", caption: "Early test" },
   { src: `${I}/origin-cleanup.jpg`, alt: "Purple Jaffy from the front, the side and the back in a neutral pose", caption: "Cleaned up, neutral pose" },
   { src: `${I}/origin-material.jpg`, alt: "Orange Jaffy in translucent jelly from three sides", caption: "Material test, jelly" },
 ];
@@ -171,7 +171,7 @@ export const jaffyProject: StudioProject = {
     "A juice drop comes to life and makes friends with three children. Three commercials for Jaffa Plus, with real plates, VFX and an AI-performed character in the same frame.",
   headline: "A character made of juice, on a real table.",
   overview:
-    "Jaffy is the new face of Jaffa Plus. He starts as a drop at the end of a straw, stands up, and gets into everything. VERSION ONE took him from the client’s first design to a finished character, then put him into three commercials and three teasers.",
+    "Jaffy is the new face of Jaffa Plus. He starts as a drop at the end of a straw, stands up, and gets into everything. VERSION ONE took him from the first tests to a finished character, then put him into three commercials and three teasers.",
   brief:
     "He had to feel like juice and like a friend. He also had to share the frame with real children, real hands and a real pack, and hold up in close-up.",
   approach:

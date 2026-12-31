@@ -123,7 +123,7 @@ export default function JaffyPage() {
         <div className="v-wrap">
           <div className="v-tag v-tag--ink v-sec__tag" data-reveal>03 / The character</div>
           <p className="v-case-approach" data-reveal style={{ "--i": 1 } as React.CSSProperties}>
-            Jaffy came to us as a purple design. We cleaned up the pose, tested what he is made of, and settled on juice.
+            Jaffy started out purple. We cleaned up the pose, tested what he is made of, and settled on juice.
           </p>
           <div className="v-case-frames jaffy-gap">
             {jaffyOrigin.map((g, i) => (
