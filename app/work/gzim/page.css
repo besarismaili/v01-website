@@ -1,0 +1,71 @@
+/* ===== Gzim: takes, tests and failures =====
+   The step player and its spacing come from the Sola and Jaffy styles, which
+   this page also loads. */
+
+.gzim-stack{ display: grid; gap: 40px; gap: clamp(28px, 4vw, 56px); }
+.gzim-stack figure, .gzim-pair figure, .gzim-flats figure{ margin: 0; }
+.gzim-stack img, .gzim-pair img, .gzim-flats img{ display: block; width: 100%; }
+
+.gzim-pair{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.gzim-pair img{ aspect-ratio: 4 / 5; object-fit: cover; }
+.gzim-flats{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 24px; }
+.gzim-flats img{ aspect-ratio: 16 / 9; object-fit: cover; }
+
+.gzim-stack figcaption, .gzim-pair figcaption, .gzim-flats figcaption, .take figcaption{
+  margin-top: 12px;
+  font-family: var(--v-mono);
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--v-grey-2);
+}
+.v-sec--white .gzim-stack figcaption, .v-sec--white .gzim-pair figcaption{ color: #4A4F5C; }
+
+.gzim-takes{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 24px; }
+.take{ margin: 0; }
+.take__frame{
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  aspect-ratio: 16 / 9;
+  background: #12141A;
+  overflow: hidden;
+  cursor: pointer;
+}
+.take__frame video{ position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; }
+.take__state{
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 10px 14px;
+  background: var(--v-black);
+  color: #fff;
+  font-family: var(--v-mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.gzim-fails .take figcaption{
+  font-family: var(--v-display);
+  font-weight: 700;
+  font-size: 22px;
+  font-size: clamp(16px, 1.7vw, 24px);
+  line-height: 1.15;
+  letter-spacing: 0;
+  color: #fff;
+}
+.gzim-big{ display: grid; gap: 40px; }
+.take img{ display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.gzim-odd, .gzim-last{ margin-top: 40px; }
+.gzim-last .take figcaption{ font-size: 40px; font-size: clamp(22px, 3.6vw, 52px); }
+
+@media (max-width: 600px){
+  .gzim-takes, .gzim-flats{ grid-template-columns: 1fr; gap: 28px; }
+  .gzim-pair{ gap: 12px; }
+  .gzim-wall .layers__steps{ grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@supports not (aspect-ratio: 1 / 1){
+  .take__frame::before{ content: ""; display: block; padding-top: 56.25%; }
+}
