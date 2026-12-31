@@ -61,6 +61,27 @@
 .gzim-odd, .gzim-last{ margin-top: 40px; }
 .gzim-last .take figcaption{ font-size: 40px; font-size: clamp(22px, 3.6vw, 52px); }
 
+.gzim-scale{ display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 32px 24px; margin: 0; }
+.gzim-scale div{ display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 14px; }
+.gzim-scale dd{
+  margin: 0;
+  font-family: var(--v-display);
+  font-weight: 800;
+  font-size: 72px;
+  font-size: clamp(34px, 5.4vw, 84px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+  color: var(--v-lime);
+}
+.gzim-scale dt{ max-width: 22ch; font-family: var(--v-mono); font-size: 14px; line-height: 1.4; letter-spacing: 0.04em; text-transform: uppercase; color: var(--v-grey-2); }
+.gzim-strip{ margin-left: 0; margin-right: 0; margin-bottom: 0; }
+.gzim-strip img{ display: block; width: 100%; }
+.gzim-strip figcaption{ margin-top: 12px; font-family: var(--v-mono); font-size: 14px; line-height: 1.4; letter-spacing: 0.04em; text-transform: uppercase; color: var(--v-grey-2); }
+
+@media (max-width: 760px){
+  .gzim-scale{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 600px){
   .gzim-takes, .gzim-flats{ grid-template-columns: 1fr; gap: 28px; }
   .gzim-pair{ gap: 12px; }

@@ -24,7 +24,7 @@ export const gzimProject: StudioProject = {
   brief:
     "Make a New Year film for a store with thousands of products, without making a catalogue. So the products are the things the family cannot get to work: the phone, the laptop, the tablet, the router, the keyboard and the lights.",
   approach:
-    "We locked the faces and the rooms first, blocked the scenes with simple 3D boxes, and drew a storyboard. Then we asked for the same things again and again, until the line, the face and the timing were right: more than 800 stills, more than 150 video takes, and over 1,200 shots inside them. Most are not in the film. Some are too good to hide, so they are on this page.",
+    "We locked the faces and the rooms first, blocked the scenes with simple 3D boxes, and drew a storyboard. Then we asked for the same things again and again, until the line, the face and the timing were right: 164 video takes with 1,295 shots inside them, and 886 stills. Played one after another, the takes run for 43 minutes. The film is 79 seconds. Most of the rest is not in it, and some is too good to hide, so it is on this page.",
   pull: "The hard part was getting two of him. Then the hard part was stopping.",
   hero_url: `${I}/hero.jpg`,
   thumbnail: `${I}/hero.jpg`,
@@ -50,7 +50,7 @@ export const gzimProject: StudioProject = {
 export const gzimMakingOf = {
   src: `${V}/making-of.mp4`,
   poster: `${I}/making-of-poster.jpg`,
-  runtime: "2:24",
+  runtime: "2:29",
 };
 
 export const gzimLead = [
@@ -114,13 +114,13 @@ export const gzimScenes: Shot[] = [
 
 export const gzimWall: Shot = {
   id: "wall",
-  title: "One bite, 64 times",
-  craft: "Takes / the mandarin",
+  title: "The sofa, 135 times",
+  craft: "Shots / Gëzim and the mandarin",
   layers: [
     layer("wall-01", "1", "One take of Gëzim eating a mandarin."),
     layer("wall-04", "4", "Four takes. Same man, same sofa, same mandarin."),
     layer("wall-16", "16", "Sixteen. The sofa changes, the light changes, he does not care."),
-    layer("wall-64", "64", "Sixty-four different shots of the same bite, and this is not all of them."),
+    layer("wall-135", "135", "Every shot we kept of that sofa: 135 of them, from 81 takes."),
   ],
 };
 
@@ -144,17 +144,34 @@ const take = (id: string, caption: string, alt: string): Take => ({
 });
 
 export const gzimRepeats: Take[] = [
-  take("dads", "One line, 25 times", "Twenty-five takes of Dad saying the same line, in a grid"),
-  take("mums", "One phone call, 36 times", "Thirty-six takes of Mum on the phone in the kitchen, in a grid"),
-  take("drenis", "One router, 25 times", "Twenty-five takes of Dreni next to the router, some with New Year lights in his hair"),
-  take("remotes", "One remote, 16 Grandpas", "Sixteen takes of Grandpa with the remote, each in another light"),
+  take("dads", "Dad, 65 times", "Sixty-five shots of Dad at his laptop, in a grid"),
+  take("mums", "Mum’s phone, 104 times", "One hundred and four shots of Mum and her phone in the kitchen, in a grid"),
+  take("drenis", "Dreni’s router, 98 times", "Ninety-eight shots of Dreni, the router and the plug, in a grid"),
+  take("grandpas", "Grandpa’s room, 232 times", "Two hundred and thirty-two shots of Grandpa’s room, each in another light"),
 ];
 
-export const gzimShots = take("shots", "More than 1,200 shots, moving", "A wall of 1,225 small moving shots from all the takes");
+// Counted by eye in every take that was kept, so the numbers match the grids.
+export const gzimScale = [
+  { n: "43 min", text: "of video, for 79 seconds of film" },
+  { n: "164", text: "video takes" },
+  { n: "1,295", text: "shots inside them" },
+  { n: "886", text: "stills" },
+];
+
+export const gzimKinds =
+  "We asked for the whole ad in one go 11 times, for half of it 14 times, scene by scene 121 times, and shot by shot 18 times. This is only what we kept.";
+
+export const gzimStrip = {
+  src: `${I}/scale.jpg`,
+  alt: "All 164 takes as a long strip of small pictures, 44 rows high, with the finished film as one short row under them",
+  caption: "Every take, end to end. One row is one minute. The green row is the film",
+};
+
+export const gzimShots = take("shots", "All 1,295 shots, moving", "A wall of 1,295 small moving shots from all the takes");
 export const gzimStills = {
   src: `${I}/stills-wall.jpg`,
-  alt: "A wall of 841 small still pictures made for the film",
-  caption: "More than 800 stills",
+  alt: "A wall of 886 small still pictures made for the film",
+  caption: "All 886 stills",
 };
 
 export const gzimFails: Take[] = [

@@ -15,15 +15,18 @@ import {
   gzimFamily,
   gzimFlats,
   gzimHallway,
+  gzimKinds,
   gzimLead,
   gzimMakingOf,
   gzimOdd,
   gzimProject as p,
   gzimRepeats,
+  gzimScale,
   gzimScenes,
   gzimSheet,
   gzimShots,
   gzimStills,
+  gzimStrip,
   gzimSuits,
   gzimWall,
 } from "@/lib/gzim";
@@ -202,9 +205,19 @@ export default function GzimPage() {
         <div className="v-wrap">
           <div className="v-case-frames-head v-sec__tag" data-reveal>
             <h2 className="v-tag">06 / Again, please</h2>
-            <span className="v-tag v-tag--lime">Pick a number</span>
+            <span className="v-tag v-tag--lime">All of it, counted</span>
           </div>
-          <div className="gzim-wall">
+          <dl className="gzim-scale" data-reveal>
+            {gzimScale.map((g) => (
+              <div key={g.n}><dt>{g.text}</dt><dd>{g.n}</dd></div>
+            ))}
+          </dl>
+          <figure className="gzim-strip jaffy-gap" data-reveal>
+            <img src={gzimStrip.src} alt={gzimStrip.alt} loading="lazy" />
+            <figcaption>{gzimStrip.caption}</figcaption>
+          </figure>
+          <p className="v-case-approach jaffy-gap" data-reveal>{gzimKinds}</p>
+          <div className="gzim-wall jaffy-gap">
             <LayerStepper title={gzimWall.title} craft={gzimWall.craft} layers={gzimWall.layers} />
           </div>
           <div className="gzim-takes jaffy-gap">
