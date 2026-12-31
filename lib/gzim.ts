@@ -24,7 +24,7 @@ export const gzimProject: StudioProject = {
   brief:
     "Make a New Year film for a store with thousands of products, without making a catalogue. So the products are the things the family cannot get to work: the phone, the laptop, the tablet, the router, the keyboard and the lights.",
   approach:
-    "We locked the faces and the rooms first, blocked the scenes with simple 3D boxes, and drew a storyboard. Then we made far more takes than we needed: more than 150 of them, with over a thousand shots inside. Most are not in the film. Some are too good to hide, so they are on this page.",
+    "We locked the faces and the rooms first, blocked the scenes with simple 3D boxes, and drew a storyboard. Then we asked for the same things again and again, until the line, the face and the timing were right: more than 800 stills, more than 150 video takes, and over 1,200 shots inside them. Most are not in the film. Some are too good to hide, so they are on this page.",
   pull: "The hard part was getting two of him. Then the hard part was stopping.",
   hero_url: `${I}/hero.jpg`,
   thumbnail: `${I}/hero.jpg`,
@@ -50,7 +50,7 @@ export const gzimProject: StudioProject = {
 export const gzimMakingOf = {
   src: `${V}/making-of.mp4`,
   poster: `${I}/making-of-poster.jpg`,
-  runtime: "1:42",
+  runtime: "2:09",
 };
 
 export const gzimLead = [
@@ -132,25 +132,48 @@ const take = (id: string, caption: string, alt: string): Take => ({
 });
 
 export const gzimRepeats: Take[] = [
-  take("dads", "One line, nine Dads", "Nine takes of Dad saying the same line, in a grid"),
+  take("dads", "One line, 25 times", "Twenty-five takes of Dad saying the same line, in a grid"),
+  take("mums", "One phone call, 36 times", "Thirty-six takes of Mum on the phone in the kitchen, in a grid"),
+  take("drenis", "One router, 25 times", "Twenty-five takes of Dreni next to the router, some with New Year lights in his hair"),
   take("remotes", "One remote, 16 Grandpas", "Sixteen takes of Grandpa with the remote, each in another light"),
 ];
+
+export const gzimShots = take("shots", "More than 1,200 shots, moving", "A wall of 1,225 small moving shots from all the takes");
+export const gzimStills = {
+  src: `${I}/stills-wall.jpg`,
+  alt: "A wall of 841 small still pictures made for the film",
+  caption: "More than 800 stills",
+};
 
 export const gzimFails: Take[] = [
   take("mandarin", "The mandarin would not go down", "Gëzim looks at us with a mandarin stuck in his mouth"),
   take("flower", "Mum’s video call", "A phone shows a yellow flower where Mum should be"),
+  take("number", "Wrong number", "The phone shows Gëzim where Mum should be"),
   take("jacket", "Grandpa in Uncle’s jacket", "Grandpa’s head on Uncle’s body, holding a tablet"),
   take("london", "Grandpa, but from London", "Grandpa wears a bowler hat instead of a felt cap"),
+  take("close", "Too close, Grandpa", "Grandpa’s face fills a fisheye lens"),
   take("sofa", "Wrong man on the sofa", "Uncle eats the mandarins while Gëzim walks away"),
   take("tablet", "That is not a tablet", "Uncle shouts at a paper bag with eye holes"),
-  take("dance", "That is not Grandpa", "Uncle dances in Grandpa’s room"),
+  take("dance", "That is not Grandpa", "Uncle waves a television around in Grandpa’s room"),
+  take("tree", "Dreni against the tree", "Dreni, with a bag on his head, wrestles the New Year tree"),
   take("portrait", "The same boy, twice", "A family portrait with the same boy standing next to himself"),
   take("router", "Dad took the boy’s scene", "Dad points at the router where the boy should be"),
+  take("wheel", "Headphones, not a steering wheel", "Seen from inside a bag, Gëzim holds headphones like a steering wheel"),
+  take("vanish", "Mum and Dad sat down and vanished", "Mum and Dad sit down next to Gëzim and fade away"),
+  take("arms", "He left without his arms", "Gëzim walks off and his two sleeves stay on the sofa"),
   take("split", "Splitting in two, badly", "A second Gëzim grows out of the first one’s side"),
   take("plate", "Three heads, one plate", "Three Gëzims from above, merged at the shoulders"),
+  take("hands", "Too many hands", "A row of hands reaches for one plate of mandarins"),
   take("four", "Four Gëzims", "Four Gëzims share a sofa"),
   take("seven", "Seven Gëzims", "Seven Gëzims sit in a row"),
   take("headphones", "Seven more, with headphones", "Seven Gëzims put on headphones at the same time"),
 ];
 
 export const gzimHallway = take("hallway", "We stopped counting", "A hallway full of Gëzims, all looking at us");
+
+export const gzimOdd = [
+  { src: `${I}/odd-dreni.jpg`, alt: "Dreni stands on the dinner table and holds the router above his head", caption: "Dreni, get down" },
+  { src: `${I}/odd-hallway.jpg`, alt: "A neon hallway full of men with very large heads", caption: "The first hallway" },
+  { src: `${I}/odd-dad.jpg`, alt: "Dad with his hair blown out sideways", caption: "Dad on a windy day" },
+  { src: `${I}/odd-grandpa.jpg`, alt: "Grandpa with two white horns on his cap and black eyes", caption: "Grandpa, with horns" },
+];

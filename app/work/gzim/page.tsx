@@ -16,10 +16,13 @@ import {
   gzimHallway,
   gzimLead,
   gzimMakingOf,
+  gzimOdd,
   gzimProject as p,
   gzimRepeats,
   gzimScenes,
   gzimSheet,
+  gzimShots,
+  gzimStills,
   gzimSuits,
   gzimWall,
 } from "@/lib/gzim";
@@ -206,6 +209,13 @@ export default function GzimPage() {
           <div className="gzim-takes jaffy-gap">
             {gzimRepeats.map((t) => <TakeLoop key={t.src} {...t} />)}
           </div>
+          <div className="gzim-big jaffy-gap">
+            <TakeLoop {...gzimShots} />
+            <figure className="take">
+              <img src={gzimStills.src} alt={gzimStills.alt} loading="lazy" />
+              <figcaption>{gzimStills.caption}</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 
@@ -217,6 +227,14 @@ export default function GzimPage() {
           </p>
           <div className="gzim-takes gzim-fails jaffy-gap">
             {gzimFails.map((t) => <TakeLoop key={t.src} {...t} />)}
+          </div>
+          <div className="gzim-takes gzim-fails gzim-odd">
+            {gzimOdd.map((g) => (
+              <figure key={g.src} className="take">
+                <img src={g.src} alt={g.alt} loading="lazy" />
+                <figcaption>{g.caption}</figcaption>
+              </figure>
+            ))}
           </div>
           <div className="gzim-fails gzim-last">
             <TakeLoop {...gzimHallway} />
