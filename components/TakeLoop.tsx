@@ -33,7 +33,13 @@ export default function TakeLoop({ src, poster, caption, alt }: Take) {
     return () => view.disconnect();
   }, []);
 
+  // The first play has to wait until the clip has its source.
+  useEffect(() => {
+    if (near && wants.current) video.current?.play().catch(() => {});
+  }, [near]);
+
   const toggle = () => {
+    setNear(true);
     wants.current = !wants.current;
     setPlaying(wants.current);
     if (wants.current) video.current?.play().catch(() => {});
@@ -53,9 +59,6 @@ export default function TakeLoop({ src, poster, caption, alt }: Take) {
           preload="none"
           disablePictureInPicture
           aria-hidden="true"
-          onLoadedData={() => {
-            if (wants.current) video.current?.play().catch(() => {});
-          }}
         />
         {!playing && <span className="take__state" aria-hidden="true">Play</span>}
       </button>
