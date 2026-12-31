@@ -10,6 +10,7 @@ import JsonLd from "@/components/JsonLd";
 import { END_MARKERS } from "@/lib/markers";
 import { pageMeta, workJsonLd } from "@/lib/seo";
 import {
+  gzimEdit,
   gzimFails,
   gzimFamily,
   gzimFlats,
@@ -221,7 +222,22 @@ export default function GzimPage() {
 
       <section className="v-sec v-sec--tight-top">
         <div className="v-wrap">
-          <div className="v-tag v-sec__tag" data-reveal>07 / Went wrong</div>
+          <div className="v-case-frames-head v-sec__tag" data-reveal>
+            <h2 className="v-tag">07 / The edit</h2>
+            <span className="v-tag v-tag--lime">Pick a cut</span>
+          </div>
+          <p className="v-case-approach" data-reveal style={i(1)}>
+            Then all of it had to become 79 seconds. Every block below is a real clip from our edit.
+          </p>
+          <div className="gzim-wall jaffy-gap">
+            <LayerStepper title={gzimEdit.title} craft={gzimEdit.craft} layers={gzimEdit.layers} />
+          </div>
+        </div>
+      </section>
+
+      <section className="v-sec v-sec--tight-top">
+        <div className="v-wrap">
+          <div className="v-tag v-sec__tag" data-reveal>08 / Went wrong</div>
           <p className="v-case-approach" data-reveal style={i(1)}>
             None of these are in the film. We asked for something else every time.
           </p>
@@ -244,7 +260,7 @@ export default function GzimPage() {
 
       <section className="v-sec v-sec--tight-top">
         <div className="v-wrap">
-          <div className="v-tag v-sec__tag" data-reveal>08 / What made it</div>
+          <div className="v-tag v-sec__tag" data-reveal>09 / What made it</div>
           <div className="v-case-frames">
             {p.gallery.map((g, n) => (
               <figure key={g.src} data-reveal style={i(n % 3)}>
