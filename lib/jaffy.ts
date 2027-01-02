@@ -13,7 +13,7 @@ const layer = (shot: string, id: string, label: string, note: string): Layer => 
 
 export const jaffyBreakdown = {
   src: `${V}/breakdown.mp4`,
-  poster: `${I}/making-of-thumb.jpg`,
+  poster: `${I}/making-of-cover.jpg`,
   runtime: "1:43",
   note: "From the first version of Jaffy to the finished ads, with the main shots wiped from plate to final.",
 };
