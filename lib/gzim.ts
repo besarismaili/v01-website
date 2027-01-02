@@ -49,7 +49,7 @@ export const gzimProject: StudioProject = {
 
 export const gzimMakingOf = {
   src: `${V}/making-of.mp4`,
-  poster: `${I}/making-of-poster.jpg`,
+  poster: `${I}/making-of-thumb.jpg`,
   runtime: "2:29",
 };
 
